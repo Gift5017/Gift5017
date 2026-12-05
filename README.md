@@ -21,7 +21,7 @@ Applications pipeline, project and professional registers
 Building bylaws library with an AI Bylaw Co-Pilot
 GIS viewer, drone inspection monitoring, public verification, reports and analytics
 
-Live: apcrda-di-03-faceless-plan-scrutiny.vercel.app
+Live: https://apcrda-di-03-faceless-plan-scrutiny.vercel.app
 
 Built as an independent prototype for problem statement DI-03 of the APCRDA Digital Amaravati internship. It is not an official APCRDA product, and the data shown is sample data.
 
@@ -43,7 +43,7 @@ AI advisor that answers questions about projects, materials and risks
 Executive task planner and calendar, project snapshot, and live operational logs
 Role-based security scope and activity logs
 
-Live: dgos-ten.vercel.app
+Live: https://dgos-ten.vercel.app
 
 The data shown is sample data.
 
@@ -61,7 +61,7 @@ Duplex Digital Systems website
 
 My web development agency's live website. The agency builds custom websites, landing pages and web applications for clients in Zimbabwe and worldwide, and handles delivery from requirements through deployment and handover.
 
-Live: duplexdigitalsystems.com
+Live: https://duplexdigitalsystems.com
 
 Screenshots [<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2be01f55-dd01-4a79-8f65-e85b947b2891" />, <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ef43d098-2812-4bf3-b49e-9060490372ab" />]
 
